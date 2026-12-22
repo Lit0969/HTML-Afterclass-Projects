@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: bisque;
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+        .box{
+            width: 170px;
+            padding: 20px;
+            background-color: lightpink;
+            border: 3px solid purple;
+            border-radius: 20px;
+            box-shadow: 5px 5px 10px gray;
+        }
+        .box img{
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .box h2{
+            color: darkmagenta;
+        }
+        .box p{
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Rainbow Beats Festival</h1>
+    <p>
+        
+Welcome to the coolest music festival!
+    </p>
+    <h2>Meet Our Performers
+
+</h2>
+<div class="container">
+    <div class="box">
+        <img src="guitar.png" alt="">
+        <h2>Rocky Star</h2>
+        <p>
+Rock music
+        </p>
+
+    </div>
+      <div class="box">
+        <img src="drums.jpg" alt="">
+        <h2>Beat Master</h2>
+        <p>
+            
+Drum Show
+        </p>
+
+    </div>
+      <div class="box">
+        <img src="piano.jpg" alt="">
+        <h2>Piano Princess</h2>
+        <p>
+            Piano Music
+        </p>
+
+    </div>
+</div>
+</body>
+</html>
