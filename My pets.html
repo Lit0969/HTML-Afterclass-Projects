@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          body{
+            background-color: rgb(0, 217, 255);
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+        .box{
+            width: 170px;
+            padding: 20px;
+            background-color: rgb(255, 0, 0);
+            border: 3px solid rgb(255, 128, 0);
+            border-radius: 20px;
+            box-shadow: 5px 5px 10px gray;
+        }
+        .box img{
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .box h2{
+            color: darkmagenta;
+        }
+        .box p{
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pet store</h1>
+    <p>
+        
+Welcome to the coolest pet shop!
+    </p>
+    <h2>Here comes the pets</h2>
+<div class="container">
+    <div class="box">
+        <img src="puppy.jpg" alt="">
+        <h2>Dogs</h2>
+    </div>
+      <div class="box">
+        <img src="kitty.jpg" alt="">
+        <h2>Cats</h2>
+    </div>
+      <div class="box">
+        <img src="Fish.jpg" alt="">
+        <h2>Fish</h2>
+
+    </div>
+</div>
+</body>
+</html>
